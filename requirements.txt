@@ -1,5 +1,5 @@
 social-auth-app-django
-social-auth-core>=7.2.0
+social-auth-core>=7.3.0
 kiwitcms-tenants
 certifi>=2026.11.20 # not directly required, pinned by Snyk to avoid a vulnerability
 cryptography>=50.0.2 # not directly required, pinned by Snyk to avoid a vulnerability
