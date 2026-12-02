@@ -8,10 +8,6 @@ GitHub App integration for Kiwi TCMS
     :target: https://pyup.io/repos/github/kiwitcms/github-app/
     :alt: Python updates
 
-.. image:: https://tidelift.com/badges/package/pypi/kiwitcms-github-app
-    :target: https://tidelift.com/subscription/pkg/pypi-kiwitcms-github-app?utm_source=pypi-kiwitcms-github-app&utm_medium=github&utm_campaign=readme
-    :alt: Tidelift
-
 .. image:: https://opencollective.com/kiwitcms/tiers/sponsor/badge.svg?label=sponsors&color=brightgreen
    :target: https://opencollective.com/kiwitcms#contributors
    :alt: Become a sponsor
