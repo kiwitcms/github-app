@@ -7,5 +7,5 @@ kiwitcms-django-plugin
 parameterized
 pylint
 pylint-django
-psycopg>=3.3.9
+psycopg>=3.3.10
 textdistance
